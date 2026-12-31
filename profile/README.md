@@ -110,16 +110,16 @@ We have built this company with love and care, keeping the long game in mind. Ou
 <!-- BLOG-POST-LIST:START -->
 <table>
   <tr>
+    <td width="34%"><a href="https://procedure.tech/blogs/ai-agent-frameworks?utm_source=github&utm_medium=org_profile"><img src="https://procedure.tech/blogs/ai-agent-frameworks/opengraph-image.png?1f82ab06ba8d46fe" width="100%" alt="The 11 Best AI Agent Frameworks in 2027"></a></td>
+    <td><a href="https://procedure.tech/blogs/ai-agent-frameworks?utm_source=github&utm_medium=org_profile"><b>The 11 Best AI Agent Frameworks in 2027</b></a><br><sub>30 Dec 2026 · AI Engineering</sub><br><br>Detailed comparison of 11 AI agent frameworks, including LangGraph, CrewAI, Google ADK and Mastra. Explore features, models, pricing and use cases to choose the right framework.</td>
+  </tr>
+  <tr>
     <td width="34%"><a href="https://procedure.tech/blogs/generative-ai-development-companies?utm_source=github&utm_medium=org_profile"><img src="https://procedure.tech/blogs/generative-ai-development-companies/opengraph-image.png?1f82ab06ba8d46fe" width="100%" alt="Top 12 Generative AI Development Companies in 2027"></a></td>
     <td><a href="https://procedure.tech/blogs/generative-ai-development-companies?utm_source=github&utm_medium=org_profile"><b>Top 12 Generative AI Development Companies in 2027</b></a><br><sub>29 Dec 2026 · AI Engineering</sub><br><br>Twelve generative AI development companies compared on delivery model, engagement options, published production work, client rating and time to start.</td>
   </tr>
   <tr>
     <td width="34%"><a href="https://procedure.tech/blogs/ai-consulting-companies?utm_source=github&utm_medium=org_profile"><img src="https://procedure.tech/blogs/ai-consulting-companies/opengraph-image.png?1f82ab06ba8d46fe" width="100%" alt="Top 10 AI Consulting Companies in 2027"></a></td>
     <td><a href="https://procedure.tech/blogs/ai-consulting-companies?utm_source=github&utm_medium=org_profile"><b>Top 10 AI Consulting Companies in 2027</b></a><br><sub>24 Dec 2026 · AI Engineering</sub><br><br>Compare 10 AI consulting companies on what the engagement produces, who implements it, advisory weight, Clutch rating and team size, plus what AI consulting costs.</td>
-  </tr>
-  <tr>
-    <td width="34%"><a href="https://procedure.tech/blogs/curiosity-engineering-slack-connector-rebuild?utm_source=github&utm_medium=org_profile"><img src="https://procedure.tech/blogs/curiosity-engineering-slack-connector-rebuild/opengraph-image.png?1f82ab06ba8d46fe" width="100%" alt="Curiosity Engineering: Rebuilding a Slack Connector as a Non-Engineer"></a></td>
-    <td><a href="https://procedure.tech/blogs/curiosity-engineering-slack-connector-rebuild?utm_source=github&utm_medium=org_profile"><b>Curiosity Engineering: Rebuilding a Slack Connector as a Non-Engineer</b></a><br><sub>24 Dec 2026 · AI Engineering</sub><br><br>A non-engineer rebuilds an open-source Slack connector using AI agents, uncovering how curiosity and better questions can drive meaningful engineering improvements.</td>
   </tr>
 </table>
 
